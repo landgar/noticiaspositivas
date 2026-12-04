@@ -1,4 +1,5 @@
 Las 10 noticias más positivas del 3 de diciembre de 2026
+<<<<<<< HEAD
 Fecha: 03/12/2026 19:37
 Cantidad: 10
 
@@ -15,11 +16,36 @@ Enlace: https://www.20minutos.es/mujer/moda/elegantes-comodas-adidas-reinventa-l
 Puntuación: 4.7
 
 3. Midi y drapeado: Zara tiene el vestido más elegante para cualquier ocasión especial
+=======
+Fecha: 03/12/2026 09:00
+Cantidad: 10
+
+1. Los "relevantes avances" en seguridad que Madrid espera con Feijóo: más policías y un Código Penal duro ante reyertas y ocupaciones
+El Ayuntamiento defiende que Madrid es una "ciudad segura", pero ve necesario reforzar aspectos como el tráfico de drogas, las agresiones sexuales y el uso de armas blancas.
+Fuente: 20 Minutos
+Enlace: https://www.20minutos.es/madrid/los-relevantes-avances-seguridad-que-madrid-espera-con-feijoo-mas-policias-un-codigo-penal-duro-ante-reyertas-okupacion_7068790_0.html
+Puntuación: 6.0
+
+2. Envían a prisión al promotor de una urbanización fallida en Ávila: los afectados perdieron hasta 40.000 euros
+Los afectados adelantaron entre 3.000 y 40.000 euros para reservar parcelas y la mayoría no logró recuperar el dinero.
+Fuente: 20 Minutos
+Enlace: https://www.20minutos.es/castilla-y-leon/avila/juez-envia-prision-promotor-una-urbanizacion-fallida-avila-los-afectados-perdieron-entre-3-000-40-000-euros_7068910_0.html
+Puntuación: 5.2
+
+3. Blanca Romero ve en esta chaqueta de firma española su armadura más estilosa
+En su última publicación, la actriz celebra un nuevo descubrimiento de moda y una actitud que parece resumirse en seguir adelante sin renunciar a una misma.
+Fuente: 20 Minutos
+Enlace: https://www.20minutos.es/mujer/moda/blanca-romero-chaqueta-diseno-espanol-mas-abierta-amor-nunca_7068702_0.html
+Puntuación: 5.0
+
+4. Midi y drapeado: Zara tiene el vestido más elegante para cualquier ocasión especial
+>>>>>>> origin/main
 La firma gallega recupera la estética de los años 80 con un vestido midi con hombreras que promete convertirse en uno de los favoritos para las próximas celebraciones.
 Fuente: 20 Minutos
 Enlace: https://www.20minutos.es/mujer/moda/midi-drapeado-zara-tiene-vestido-mas-elegante-para-cualquier-ocasion-especial_7060795_0.html
 Puntuación: 4.7
 
+<<<<<<< HEAD
 4. El Rey defiende en Bruselas la importancia de proteger la frontera sur
 Felipe VI celebra la incorporación de Ceuta y Melilla al Comité de las Regiones: “plantean valiosos ejemplos de convivencia para Europa”
 Fuente: La Vanguardia
@@ -60,4 +86,40 @@ Puntuación: 3.0
 La serie de suspense psicológico creada por Quinn Shephard ha sido una de las últimas sensaciones de la plataforma de streaming y continuará durante una nueva entrega de episodios.
 Fuente: 20 Minutos
 Enlace: https://www.20minutos.es/cinemania/series/cuerpo-body-netflix-renovacion-segunda-temporada_7068864_0.html
+=======
+5. Dónde ver el Real Madrid - Barça: día y hora de un apasionante Clásico de Euroliga
+Madrid y Barça llegan empatados a ocho victorias y seis derrotas. Los de Sekulic buscan romper su racha negativa con refuerzos de última hora. El partido, en directo en Movistar Plus
+Fuente: La Vanguardia
+Enlace: https://www.lavanguardia.com/comprar/cultura-ocio/20261203/11698212/donde-ver-real-madrid-barca-dia-hora-clasico-euroliga-mkt-movi.html
+Puntuación: 3.0
+
+6. La invasión de las 'mesas pantalla'
+Crónica de mesas de éxito en televisión.
+Fuente: 20 Minutos
+Enlace: https://www.20minutos.es/television/propagacion-las-mesas-pantalla_7068385_3.html
+Puntuación: 3.0
+
+7. La teragnosis: el tratamiento contra el cáncer de próstata que localiza el tumor y lo trata desde dentro
+Este tratamiento supone un gran avance porque permite eliminar con precisión las células dañadas sin afectar a células sanas.
+Fuente: 20 Minutos
+Enlace: https://www.20minutos.es/salud/teragnosis-tratamiento-cancer-prostata-avanzado-como-funciona_7053489_0.html
+Puntuación: 3.0
+
+8. Un Barça comprometido manda a la lona al Atlético
+Los de Flick someten al conjunto rojiblaco con un triunfo trabajado que se certificó con los goles de Raphinha y Lamine Yamal
+Fuente: La Vanguardia
+Enlace: https://www.lavanguardia.com/deportes/fc-barcelona/20261202/11699003/barca-comprometido-manda-lona-atletico.html
+Puntuación: 3.0
+
+9. La cruzada de Mourinho contra "los gatos escondidos": "Se asustaron con las 10 victorias y querían acabar el trabajo"
+El portugués critica con dureza al árbitro de campo y de VAR del partido contra el Alavés y a los Comités que han decidido mantener la sanción a Bellingham. "Es extraño. ¿No queréis que me preocupe?". Leer
+Fuente: El Mundo
+Enlace: https://www.elmundo.es/deportes/futbol/primera-division/2026/12/02/6b108549e4d4d8ed148b4582.html
+Puntuación: 3.0
+
+10. El aeropuerto inaugurado en uno de los lugares más inhóspitos y salvajes
+Este nuevo aeródromo de Groenlandia permitirá a más aventureros visitar uno de los destinos más inhóspitos del planeta gracias a su remota ubicación.
+Fuente: 20 Minutos
+Enlace: https://www.20minutos.es/viajes/actualidad/este-es-aeropuerto-ilulissat-recien-inagurado-groenlandia-lugares-mas-inhospitos-salvajes-planeta_7057474_0.html
+>>>>>>> origin/main
 Puntuación: 3.0
