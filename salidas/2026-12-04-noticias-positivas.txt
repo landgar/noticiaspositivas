@@ -1,5 +1,9 @@
 Las 10 noticias más positivas del 4 de diciembre de 2026
+<<<<<<< HEAD
 Fecha: 04/12/2026 12:57
+=======
+Fecha: 04/12/2026 10:57
+>>>>>>> origin/main
 Cantidad: 10
 
 1. Hecher Sosa busca su segunda victoria en la UFC: el canario se enfrenta a Abdul Hussein en Riad
@@ -26,6 +30,7 @@ Fuente: 20 Minutos
 Enlace: https://www.20minutos.es/mujer/moda/elegantes-comodas-adidas-reinventa-las-clasicas-gazelle-con-un-diseno-color-burdeos-que-promete-conquistar-las-expertas-moda_7058952_0.html
 Puntuación: 4.7
 
+<<<<<<< HEAD
 5. Los mejores burletes para puertas y ventanas: 10 opciones para aislar tu casa del frío
 Evita las corrientes de aire y reduce las pérdidas de calor en casa con estas soluciones aislantes fáciles de instalar
 Fuente: La Vanguardia
@@ -60,4 +65,34 @@ Puntuación: 3.0
 Aeternum Game, estudio de Talavera de la Reina, lanza 'Aeterna Lucis', secuela de su exitoso primer título, 'Aeterna Noctis'.
 Fuente: 20 Minutos
 Enlace: https://www.20minutos.es/videojuegos/toledo-para-mundo-llega-aeterna-lucis-secuela-juego-espanol-que-conquisto-japon-estados-unidos_7069623_0.html
+=======
+6. Jódar disfruta del triunfo del Real Madrid en el Clásico de Euroliga: ovación y canasta junto a Felipe Reyes
+El tenista madrileño acudió al Movistar Arena para presenciar el encuentro de Euroliga entre el Real Madrid y el FC Barcelona.
+Fuente: 20 Minutos
+Enlace: https://www.20minutos.es/deportes/tenis/rafa-jodar-disfruta-triunfo-real-madrid-clasico-euroliga-ovacion-canasta-junto-felipe-reyes_7069635_0.html
+Puntuación: 3.0
+
+7. Salvamento Marítimo rescata otros tres cayucos con 336 migrantes en El Hierro y Tenerife
+A bordo de las embarcaciones viajaban cinco menores de edad. Uno de los ocupantes de los pasajeros, mayor de edad, tuvo que ser trasladado al hospital en estado grave.
+Fuente: 20 Minutos
+Enlace: https://www.20minutos.es/canarias/las-palmas/salvamento-maritimo-rescata-otros-tres-cayucos-con-336-migrantes-aguas-proximas-hierro-tenerife_7069637_0.html
+Puntuación: 3.0
+
+8. De Toledo para el mundo: llega 'Aeterna Lucis', secuela del juego español que conquistó Japón y EEUU
+Aeternum Game, estudio de Talavera de la Reina, lanza 'Aeterna Lucis', secuela de su exitoso primer título, 'Aeterna Noctis'.
+Fuente: 20 Minutos
+Enlace: https://www.20minutos.es/videojuegos/toledo-para-mundo-llega-aeterna-lucis-secuela-juego-espanol-que-conquisto-japon-estados-unidos_7069623_0.html
+Puntuación: 3.0
+
+9. Rescatan tres cayucos con 336 migrantes en aguas próximas a El Hierro y Tenerife
+Salvamento Marítimo y Guardia Civil han rescatado durante este jueves y las primeras horas de este viernes tres cayucos con 336 migrantes en aguas próximas a la isla de El Hierro y de Tenerife, según ha informado el ente institucional y el Centro Coordinador de Emergencias y Seguridad del 112 de Canarias.
+Fuente: Europa Press
+Enlace: https://www.europapress.es/islas-canarias/noticia-rescatan-dos-cayucos-275-migrantes-aguas-proximas-hierro-20261204092833.html
+Puntuación: 3.0
+
+10. Xiquilín, la gata sibarita y luchadora que ha superado con éxito tres intervenciones por tumores mamarios
+Xiquilín, una gata europea de pelo corto de 15 años, vive con la familia de Verónica en Mollerussa (Lleida) y acaba de superar con éxito una nueva intervención quirúrgica, la tercera de su vida.
+Fuente: 20 Minutos
+Enlace: https://www.20minutos.es/animaleros/xiquilin-gata-sibarita-luchadora-superado-exito-tres-intervenciones-tumores-mamarios_7068839_0.html
+>>>>>>> origin/main
 Puntuación: 3.0
